@@ -12,7 +12,7 @@
 ```
 # ARM Harness
 
-[![skills.sh](https://skills.sh/b/armcompany/arm-harness-skill)](https://www.skills.sh/armcompany/arm-harness-skill/harness-engineering)
+[![skills.sh](https://skills.sh/b/armcompany/skills)](https://github.com/armcompany/skills/tree/main/skills/harness-engineering)
 
 `harness-engineering` gives coding agents a persistent, project-owned execution system. It can analyze an existing repository, create or improve its Harness, execute features through explicit validation, recover after interruption, and turn repeated failures into durable controls.
 
@@ -53,18 +53,19 @@ The exact structure is adapted to the existing project. Files that add no recove
 - resumes work across threads, restarts, editors, providers, and models;
 - supports mixed-stack repositories with separate validation lanes;
 - converts recurring agent mistakes into concise rules or deterministic checks;
+- uses a Harness²-inspired Propose–Probe–Compose loop to compare bounded harness variants on the same task and preserve only evidence-supported, reusable lessons;
 - applies an application security baseline—server-side authorization, secret hygiene, database exposure, RLS, and authentication checks—to any software created under it;
 - can suggest relevant optional skills for the current task without installing or requiring them.
 
 ## Installation
 
-Install the skill from GitHub using [skills.sh](https://skills.sh/docs):
+Install the skill from the [ArmCompany aggregate catalog](https://github.com/armcompany/skills/tree/main/skills/harness-engineering) using [skills.sh](https://skills.sh/docs):
 
 ```bash
-npx skills add armcompany/arm-harness-skill --skill harness-engineering
+npx skills add https://github.com/armcompany/skills --skill harness-engineering
 ```
 
-Or install the `arm-harness` npm package to get the `harness` CLI and the bundled skill and scripts:
+Or install the `arm-harness` npm package to get the optional `harness` CLI wrapper. The skill is installed separately from the aggregate catalog above:
 
 ```bash
 npm install -g arm-harness   # or add it as a dev dependency
